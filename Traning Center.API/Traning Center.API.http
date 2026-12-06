@@ -1,0 +1,110 @@
+@host = https://localhost:7154
+
+POST {{host}}/api/Attendances
+Content-Type: application/json
+
+{
+  "enrollmentId": 1,
+  "date": "2026-12-05",
+  "isPresent": true
+}
+
+###
+
+POST {{host}}/api/Payments
+Content-Type: application/json
+
+{
+  "enrollmentId": 1,
+  "amount": 40
+}
+
+###
+
+GET {{host}}/api/Enrollments/1/balance
+
+###
+
+POST {{host}}/api/Students
+Content-Type: application/json
+
+{
+  "fullName": "",
+  "email": "not-an-email",
+  "phone": "0790000000"
+}
+
+###
+
+POST {{host}}/api/Courses
+Content-Type: application/json
+
+{
+  "title": "",
+  "description": "test",
+  "price": -5,
+  "maxSeats": 0,
+  "trainerId": 1
+}
+
+###
+
+GET {{host}}/api/Attendances/enrollment/1
+
+###
+
+POST {{host}}/api/Auth/register
+Content-Type: application/json
+
+{
+  "email": "sara@test.com",
+  "password": "123456"
+}
+###
+
+POST {{host}}/api/Auth/login
+Content-Type: application/json
+
+{
+  "email": "sara@test.com",
+  "password": "123456"
+}
+
+###
+
+GET {{host}}/api/Students
+
+###
+
+GET {{host}}/api/Students
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjEiLCJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9lbWFpbGFkZHJlc3MiOiJzYXJhQHRlc3QuY29tIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiU3R1ZGVudCIsImV4cCI6MTc5NjUyNjI3MiwiaXNzIjoiVHJhaW5pbmdDZW50ZXJBUEkiLCJhdWQiOiJUcmFpbmluZ0NlbnRlclVzZXJzIn0.IWUhHlsF19-XrGn3UtT0dEGvs4aBOiEBhCA_fVGRWBs
+
+
+###
+
+
+DELETE {{host}}/api/Students/99
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjEiLCJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9lbWFpbGFkZHJlc3MiOiJzYXJhQHRlc3QuY29tIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiQWRtaW4iLCJleHAiOjE3OTY1Mjc2MTgsImlzcyI6IlRyYWluaW5nQ2VudGVyQVBJIiwiYXVkIjoiVHJhaW5pbmdDZW50ZXJVc2VycyJ9.hZhtISbaGet75MnSNOC0GBA6yEb3A-e9MHoygxuqKeI
+
+
+###
+
+GET {{host}}/api/Courses
+
+
+###
+
+GET {{host}}/api/Courses
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjEiLCJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9lbWFpbGFkZHJlc3MiOiJzYXJhQHRlc3QuY29tIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiQWRtaW4iLCJleHAiOjE3OTY1ODIwMzQsImlzcyI6IlRyYWluaW5nQ2VudGVyQVBJIiwiYXVkIjoiVHJhaW5pbmdDZW50ZXJVc2VycyJ9.KTe-tYl0jYdSjz1s_IfUyMaBKnHghaVn7f6TMht6RcQ
+
+
+###
+
+POST {{host}}/api/Payments
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjEiLCJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9lbWFpbGFkZHJlc3MiOiJzYXJhQHRlc3QuY29tIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiQWRtaW4iLCJleHAiOjE3OTY1ODIwMzQsImlzcyI6IlRyYWluaW5nQ2VudGVyQVBJIiwiYXVkIjoiVHJhaW5pbmdDZW50ZXJVc2VycyJ9.KTe-tYl0jYdSjz1s_IfUyMaBKnHghaVn7f6TMht6RcQ
+
+{
+  "enrollmentId": 1,
+  "amount": -5
+}
